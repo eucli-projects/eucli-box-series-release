@@ -6,6 +6,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -27,6 +28,7 @@
           "version": "0.1.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -48,6 +50,7 @@
           "version": "0.1.2"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -69,6 +72,7 @@
           "version": "0.1.3"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -90,6 +94,14 @@
           "version": "0.1.6"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -111,6 +123,14 @@
           "version": "0.2.0"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -132,6 +152,14 @@
           "version": "0.2.1"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -160,6 +188,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -181,6 +210,7 @@
           "version": "0.1.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -202,6 +232,7 @@
           "version": "0.4.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -223,6 +254,7 @@
           "version": "0.6.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -251,6 +283,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -272,6 +305,7 @@
           "version": "0.1.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -293,6 +327,7 @@
           "version": "0.2.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -314,6 +349,7 @@
           "version": "0.3.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -342,6 +378,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -363,6 +400,14 @@
           "version": "0.1.1"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -384,6 +429,14 @@
           "version": "0.2.0"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -412,6 +465,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -433,6 +487,14 @@
           "version": "0.1.1"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -454,6 +516,14 @@
           "version": "0.2.0"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -475,6 +545,14 @@
           "version": "0.2.1"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -503,6 +581,20 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "列出并读取当前会话中的图片附件，用作生成参考图。",
+              "id": "session-attachments",
+              "name": "读取会话图片"
+            },
+            {
+              "access": "write",
+              "description": "把生成结果写入当前会话，由宿主代写并挂回本次回复。",
+              "id": "session-attachments",
+              "name": "写入会话图片"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -524,6 +616,20 @@
           "version": "0.1.2"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "列出并读取当前会话中的图片附件，用作生成参考图。",
+              "id": "session-attachments",
+              "name": "读取会话图片"
+            },
+            {
+              "access": "write",
+              "description": "把生成结果写入当前会话，由宿主代写并挂回本次回复。",
+              "id": "session-attachments",
+              "name": "写入会话图片"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -552,6 +658,14 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [
+            {
+              "access": "reference",
+              "description": "把会话中已有的图片按 ID 引用进本次回复，不落盘、ID 不变。",
+              "id": "session-attachments",
+              "name": "引用会话图片"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -573,6 +687,14 @@
           "version": "0.1.1"
         },
         {
+          "capabilities": [
+            {
+              "access": "reference",
+              "description": "把会话中已有的图片按 ID 引用进本次回复，不落盘、ID 不变。",
+              "id": "session-attachments",
+              "name": "引用会话图片"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -601,6 +723,20 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "获取当前工作区的注册目录，并按工作区范围校验路径参数。",
+              "id": "workspace",
+              "name": "工作区路径"
+            },
+            {
+              "access": "write",
+              "description": "把读取到的图片写入当前会话，由宿主代写并挂回本次回复。",
+              "id": "session-attachments",
+              "name": "写入会话图片"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -629,6 +765,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.3.0",
             "minimumVersion": "0.1.0"
@@ -657,6 +794,32 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "宿主随执行注入当前会话所在工作区的标识；不在工作区会话里就不注入。",
+              "id": "workspace-identity",
+              "name": "工作区标识"
+            },
+            {
+              "access": "read",
+              "description": "按工作区范围读取角色名、角色标识与角色描述；不带工作区标识时读取全部角色。",
+              "id": "role-directory",
+              "name": "读取角色名册"
+            },
+            {
+              "access": "write",
+              "description": "把一条消息真正发进指定角色的会话，等该角色停下后取回它最新的回复。",
+              "id": "session-message",
+              "name": "发送会话消息"
+            },
+            {
+              "access": "write",
+              "description": "把别处待确认的事摆到当前会话上，等用户点头或拒绝后把结论带回。",
+              "id": "tool-confirmation",
+              "name": "转呈外部确认"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -678,6 +841,32 @@
           "version": "0.3.1"
         },
         {
+          "capabilities": [
+            {
+              "access": "read",
+              "description": "宿主随执行注入当前会话所在工作区的标识；不在工作区会话里就不注入。",
+              "id": "workspace-identity",
+              "name": "工作区标识"
+            },
+            {
+              "access": "read",
+              "description": "按工作区范围读取角色名、角色标识与角色描述；不带工作区标识时读取全部角色。",
+              "id": "role-directory",
+              "name": "读取角色名册"
+            },
+            {
+              "access": "write",
+              "description": "把一条消息真正发进指定角色的会话，等该角色停下后取回它最新的回复。",
+              "id": "session-message",
+              "name": "发送会话消息"
+            },
+            {
+              "access": "write",
+              "description": "把别处待确认的事摆到当前会话上，等用户点头或拒绝后把结论带回。",
+              "id": "tool-confirmation",
+              "name": "转呈外部确认"
+            }
+          ],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -1000,6 +1189,7 @@
       "sourceRepository": "https://github.com/noelle-silva/eucli-box-ai-tools",
       "versions": [
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -1021,6 +1211,7 @@
           "version": "0.1.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -1042,6 +1233,7 @@
           "version": "0.1.1"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -1063,6 +1255,7 @@
           "version": "0.2.0"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -1084,6 +1277,7 @@
           "version": "0.2.1"
         },
         {
+          "capabilities": [],
           "compatibility": {
             "maximumVersionExclusive": "0.2.0",
             "minimumVersion": "0.1.0"
@@ -1108,5 +1302,5 @@
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T16:09:51.0078922Z"
+  "updatedAt": "2026-12-24T01:08:56.4676052Z"
 }
