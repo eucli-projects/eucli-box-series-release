@@ -1299,8 +1299,36 @@
           "version": "0.3.0"
         }
       ]
+    },
+    {
+      "kind": "provider-plugin",
+      "id": "opencode-zen-free",
+      "sourceRepository": "https://github.com/eucli-projects/eucli-box-provider-plugins",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-24T10:52:47.362Z",
+          "sourceRevision": "1ce874189539735dee739c09c858cf44767c9fd2",
+          "compatibility": {
+            "minimumVersion": "0.1.41",
+            "maximumVersionExclusive": "0.2.0"
+          },
+          "releaseNotes": "## 0.1.0 - 2026-12-24\n\n- 首次发布：使用 Go 原生重写 OpenCode Zen Free 免费模型聚合通道供应商插件（单文件可执行程序，免登录）。\n- 支持实时拉取 Zen 免费模型清单、动态刷新 OpenCode 2.x 客户端版本与追踪头、工具名双向映射与非流式自动聚合。",
+          "releaseUrl": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/tag/opencode-zen-free/v0.1.0",
+          "packages": [
+            {
+              "platform": "windows-x64",
+              "releaseTag": "opencode-zen-free/v0.1.0",
+              "fileName": "provider-plugin-opencode-zen-free_0.1.0_windows-x64.zip",
+              "sizeBytes": 5327462,
+              "sha256": "2221ac82b03a84e2dbd894de7bd08fce4c26b2f4d049735c24450eb8361256ae",
+              "url": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/download/opencode-zen-free/v0.1.0/provider-plugin-opencode-zen-free_0.1.0_windows-x64.zip"
+            }
+          ]
+        }
+      ]
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T01:08:56.4676052Z"
+  "updatedAt": "2026-12-24T10:52:47.362Z"
 }
