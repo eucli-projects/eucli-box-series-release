@@ -1327,8 +1327,36 @@
           ]
         }
       ]
+    },
+    {
+      "kind": "provider-plugin",
+      "id": "workbuddy",
+      "sourceRepository": "https://github.com/eucli-projects/eucli-box-provider-plugins",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-24T10:52:48.861Z",
+          "sourceRevision": "1ce874189539735dee739c09c858cf44767c9fd2",
+          "compatibility": {
+            "minimumVersion": "0.1.41",
+            "maximumVersionExclusive": "0.2.0"
+          },
+          "releaseNotes": "## 0.1.0 - 2026-12-24\n\n- 首次发布：使用 Go 原生重写 WorkBuddy 供应商插件（单文件可执行程序，零外部运行时依赖）。\n- 支持中国版（copilot.tencent.com）与国际版（www.workbuddy.ai）实例配置、浏览器交互登录轮询、API Key 登录、自动令牌续期与多实例凭据隔离。\n- 支持免费 DeepSeek / GLM / Kimi / GPT 等模型自动发现、中国版 Claude 原生 Anthropic Messages 通道、上游流式自动聚合与多轮思考签名（extra_fields）保活。",
+          "releaseUrl": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/tag/workbuddy/v0.1.0",
+          "packages": [
+            {
+              "platform": "windows-x64",
+              "releaseTag": "workbuddy/v0.1.0",
+              "fileName": "provider-plugin-workbuddy_0.1.0_windows-x64.zip",
+              "sizeBytes": 5397987,
+              "sha256": "3e7bda668d0eaba21c43d36f9694e60ccdd0e8b20ef78dd9d21774bcb468dc44",
+              "url": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/download/workbuddy/v0.1.0/provider-plugin-workbuddy_0.1.0_windows-x64.zip"
+            }
+          ]
+        }
+      ]
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T10:52:47.362Z"
+  "updatedAt": "2026-12-24T10:52:48.861Z"
 }
