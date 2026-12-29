@@ -1355,8 +1355,36 @@
           ]
         }
       ]
+    },
+    {
+      "kind": "provider-plugin",
+      "id": "openai-chatgpt",
+      "sourceRepository": "https://github.com/eucli-projects/eucli-box-provider-plugins",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-29T07:07:30.190Z",
+          "sourceRevision": "d7356a34c61e7df59b5185696ca02fb8e7e4b065",
+          "compatibility": {
+            "minimumVersion": "0.1.43",
+            "maximumVersionExclusive": "0.2.0"
+          },
+          "releaseNotes": "## 0.1.0 - 2026-12-29\n\n- 首次发布：OpenAI ChatGPT 官方订阅供应商插件（原生 Go 单文件，零外部运行时依赖）。\n- 完整实现 OpenAI 官方 Sign in with ChatGPT 动态客户端注册（OAuth 2.0 + PKCE + OIDC JWKS RS256 验签）、本地回环回调、Windows DPAPI 加密存储与按账号单飞令牌刷新。\n- 支持在同一供应商实例中同时保存多个已登录 ChatGPT 账号、手动切换当前生效账号以及单号/全部退出注销（严格不做自动轮询）。\n- 内置 OpenAI Chat Completions ↔ OpenAI Responses API（强制 stream: true / store: false）实时双向协议转换，支持模型自动发现、多轮工具调用、视觉输入、思维链摘要与加密思考态透传。",
+          "releaseUrl": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/tag/openai-chatgpt/v0.1.0",
+          "packages": [
+            {
+              "platform": "windows-x64",
+              "releaseTag": "openai-chatgpt/v0.1.0",
+              "fileName": "provider-plugin-openai-chatgpt_0.1.0_windows-x64.zip",
+              "sizeBytes": 5678392,
+              "sha256": "97ca788ebbb5b2ea4617114da6c282d8d048730c200bfec5b9ba83a830fcccad",
+              "url": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/download/openai-chatgpt/v0.1.0/provider-plugin-openai-chatgpt_0.1.0_windows-x64.zip"
+            }
+          ]
+        }
+      ]
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T10:52:48.861Z"
+  "updatedAt": "2026-12-29T07:07:30.190Z"
 }
