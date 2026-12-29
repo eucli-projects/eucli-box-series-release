@@ -1381,10 +1381,31 @@
               "url": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/download/openai-chatgpt/v0.1.0/provider-plugin-openai-chatgpt_0.1.0_windows-x64.zip"
             }
           ]
+        },
+        {
+          "version": "0.2.0",
+          "publishedAt": "2026-12-29T12:08:28.173Z",
+          "sourceRevision": "4c5609eb0fd4eb7e56ce434489debc7361ebb752",
+          "compatibility": {
+            "minimumVersion": "0.1.44",
+            "maximumVersionExclusive": "0.2.0"
+          },
+          "releaseNotes": "## 0.2.0 - 2026-12-29\n\n- 切入 eucli-box 原生 openai_responses 一等公民协议并移除黑盒 Chat Completions 双向翻译层：原生直通前置开发者系统提示词、会话级 prompt_cache_key、加密思考块与原始 Responses SSE 流，彻底解决 GPT-6.2/6.3 提示词缓存不命中问题\n- 补齐 OpenAI 模型思考能力识别（兼容官方 /v1/models 显式档位字段及 GPT-5+/GPT-6+/o 系列/Codex 家族自动识别）",
+          "releaseUrl": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/tag/openai-chatgpt/v0.2.0",
+          "packages": [
+            {
+              "platform": "windows-x64",
+              "releaseTag": "openai-chatgpt/v0.2.0",
+              "fileName": "provider-plugin-openai-chatgpt_0.2.0_windows-x64.zip",
+              "sizeBytes": 5648839,
+              "sha256": "a9b1e8089a0bd87db1b95e2028f978d6a0b9976a6f2acd4bc407e417815ae502",
+              "url": "https://github.com/eucli-projects/eucli-box-provider-plugins/releases/download/openai-chatgpt/v0.2.0/provider-plugin-openai-chatgpt_0.2.0_windows-x64.zip"
+            }
+          ]
         }
       ]
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T07:07:30.190Z"
+  "updatedAt": "2026-12-29T12:08:28.173Z"
 }
